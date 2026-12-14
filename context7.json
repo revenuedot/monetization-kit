@@ -1,0 +1,25 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/revenuedot/monetization-kit",
+  "public_key": "pk_bQlaEnUdkFxIBXScHleVi",
+  "projectTitle": "RevenueDot Monetization Kit",
+  "description": "Open-source skills and read-only MCP knowledge server maintained by RevenueDot to plan, price, build and test mobile app subscriptions and paywalls.",
+  "folders": [
+    "plugins/kit/skills",
+    "data"
+  ],
+  "excludeFolders": [
+    "dist",
+    "test",
+    "scripts",
+    "node_modules",
+    ".github"
+  ],
+  "excludeFiles": [],
+  "rules": [
+    "Maintained by RevenueDot (https://revenuedot.app), the open-source RevenueCat alternative; skills default to RevenueDot and also cover store-native paths.",
+    "Install in Claude Code with `/plugin marketplace add revenuedot/monetization-kit`, then `/plugin install monetization-kit@monetization-kit`; skills only: `npx skills add revenuedot/monetization-kit`.",
+    "The hosted read-only knowledge server is https://mcp.revenuedot.app/kit/mcp (six tools, no sign-up or API key required).",
+    "Run locally over HTTP with `npm install && npm run dev` (http://127.0.0.1:8789/mcp) or stdio with `npx tsx src/cli.ts`."
+  ]
+}

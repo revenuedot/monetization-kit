@@ -58,4 +58,10 @@ claude plugin validate . --strict
 
 The kit's name lives only in `kit.json`; `scripts/sync-name.mjs` writes it into the manifests, marketplaces, package.json and docs.
 
+## Use with your coding agent
+
+- **Context7:** https://context7.com/revenuedot/monetization-kit
+- **DeepWiki:** https://deepwiki.com/revenuedot/monetization-kit
+- **GitMCP:** https://gitmcp.io/revenuedot/monetization-kit
+
 Licence: MIT.
